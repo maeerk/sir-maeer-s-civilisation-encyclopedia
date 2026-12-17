@@ -129,6 +129,22 @@ Checking the rule for the human player also reveals the foreign units next to th
 
 **Borders under peace.** Moving a land unit other than a Diplomat or Caravan onto a tile owned by another civilisation, when that tile has a city, irrigation, a mine or a road, counts as entering foreign territory. If the civilisations are at peace, the human player is asked whether to break the treaty and can cancel. Under a Republic or Democracy the Senate blocks the break. A computer land unit at peace with the human stops before entering the human's territory.
 
+## Pillaging by enemy civilisations
+
+A land unit of a computer civilisation destroys the irrigation and mine on a tile when all of these are true:
+
+- The unit moves one tile a turn: Settlers, Militia, Phalanx, Legion, Musketeers, Riflemen, Catapult or Cannon. Faster units never pillage.
+- You are not at peace with its civilisation.
+- The city nearest to the tile is yours, no more than three away. Distance here is the longer of the east–west and north–south gaps plus half the shorter one, rounded down.
+- The tile is irrigated or mined, and has no city on it.
+- The unit has movement left and nothing more urgent to do, such as attacking.
+
+The irrigation and mine are destroyed together, and the unit's turn ends. Roads and railroads stay. Computer civilisations never pillage each other's land.
+
+Stepping onto a tile usually uses up such a unit's move, so you have a turn to attack it. A unit that arrives along a road can have enough movement left to pillage at once.
+
+Barbarians follow a different rule; see [How barbarians fight](/world/exploration#how-barbarians-fight).
+
 ## Attacks from the sea, and ships
 
 - Land units cannot attack from a boat.
