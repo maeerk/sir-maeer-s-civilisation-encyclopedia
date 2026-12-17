@@ -1,8 +1,8 @@
 ---
-layout: page
-title: Home
+layout: doc
+title: "Sir Maeer's Civilisation"
 titleTemplate: false
-sidebar: false
+aside: false
 ---
 
 <Home />

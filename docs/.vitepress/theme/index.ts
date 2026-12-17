@@ -1,19 +1,20 @@
+import { h } from 'vue'
 import type { Theme } from 'vitepress'
-import DefaultTheme from 'vitepress/theme-without-fonts'
+import DefaultTheme from 'vitepress/theme'
 
-import '@fontsource/alegreya/700.css'
-import '@fontsource/alegreya/800.css'
-import '@fontsource/alegreya-sans/400.css'
-import '@fontsource/alegreya-sans/400-italic.css'
-import '@fontsource/alegreya-sans/500.css'
-import '@fontsource/alegreya-sans/700.css'
+import '@fontsource-variable/source-serif-4/wght.css'
+import '@fontsource-variable/source-serif-4/wght-italic.css'
 import './custom.css'
 
 import Home from './components/Home.vue'
+import Plates from './components/Plates.vue'
+import SeeAlso from './components/SeeAlso.vue'
 
 export default {
   extends: DefaultTheme,
+  Layout: () => h(DefaultTheme.Layout, null, { 'aside-outline-after': () => h(SeeAlso) }),
   enhanceApp({ app }) {
     app.component('Home', Home)
+    app.component('Plates', Plates)
   }
 } satisfies Theme

@@ -1,23 +1,20 @@
 import { defineConfig } from 'vitepress'
 import { sections } from './sections.ts'
 
-// GitHub Pages serves this repository at maeerk.github.io/sir-maeer-civilisation/
-const base = '/sir-maeer-civilisation/'
+// GitHub Pages serves this repository at maeerk.github.io/sir-maeer-s-civilisation/
+const base = '/sir-maeer-s-civilisation/'
 
 export default defineConfig({
   base,
   lang: 'en-GB',
-  title: 'Sir Maeer Civilisation',
-  description: 'The encyclopedia of Sir Maeer Civilisation: terrain, cities, armies and how they work.',
+  title: "Sir Maeer's Civilisation",
+  description: "The encyclopedia of Sir Maeer's Civilisation: terrain, cities, armies and how they work.",
   cleanUrls: true,
+  // the design is a white page; the switch still offers dark
+  appearance: { initialValue: 'light' },
   head: [['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}logo.svg` }]],
   themeConfig: {
     logo: '/logo.svg',
-    nav: sections.map((s) => ({
-      text: s.text,
-      link: s.items[0].link,
-      activeMatch: `^/${s.items[0].link.split('/')[1]}/`
-    })),
     sidebar: sections.map(({ text, items }) => ({
       text,
       items: items.map(({ text, link }) => ({ text, link }))

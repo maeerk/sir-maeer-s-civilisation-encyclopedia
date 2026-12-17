@@ -1,9 +1,8 @@
-// One list of every article. The sidebar, top bar and home page all read it,
-// so adding an article here makes it show up in all three.
+// One list of every article. The sidebar and home page both read it,
+// so adding an article here makes it show up in both.
 export const sections = [
   {
     text: 'The world',
-    terrain: 'grass',
     items: [
       { text: 'Terrain', link: '/world/terrain', about: 'What each tile yields and how it slows armies' },
       { text: 'Resources', link: '/world/resources', about: 'Special tiles worth settling near' },
@@ -12,7 +11,6 @@ export const sections = [
   },
   {
     text: 'Cities',
-    terrain: 'plains',
     items: [
       { text: 'Founding and growth', link: '/cities/growth', about: 'Food, citizens and city size' },
       { text: 'Production', link: '/cities/production', about: 'What a city can make, and how fast' },
@@ -21,7 +19,6 @@ export const sections = [
   },
   {
     text: 'Armies',
-    terrain: 'mountain',
     items: [
       { text: 'Units', link: '/armies/units', about: 'Attack, defence and movement' },
       { text: 'Combat', link: '/armies/combat', about: 'How a battle is decided' }
@@ -29,7 +26,6 @@ export const sections = [
   },
   {
     text: 'Civilisation',
-    terrain: 'sea',
     items: [
       { text: 'Nations', link: '/civilisation/nations', about: 'Leaders, personalities and how a game begins' },
       { text: 'Technology', link: '/civilisation/technology', about: 'Research and what it unlocks' },

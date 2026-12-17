@@ -2,6 +2,8 @@
 
 Civilization has 28 unit types. Each has a home domain (land, air or sea), an attack value, a defence value, a number of moves, a build cost, a technology needed to build it, and a technology that makes it obsolete. This article explains the table and the rules that apply to particular units. The battle odds are covered elsewhere.
 
+<Plates set="units" />
+
 ## The unit table
 
 Build cost is shown in shields for the human player. Movement is the number of whole moves a unit gets each turn. "Obsolete with" is the advance which stops a unit being built once you know it; see the section on obsolescence for what happens to units already in play.

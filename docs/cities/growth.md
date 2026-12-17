@@ -2,6 +2,8 @@
 
 This article covers how a city comes into being, how it feeds its citizens and grows, how the people in it behave, and how disorder and celebration arise. Shields, trade and buildings are covered in the companion articles on production and buildings.
 
+<Plates set="cities" />
+
 ## Founding a city
 
 - **By Settlers.** Settlers can found a new city on a land square. They cannot found one on ocean, and they cannot found one in the top two or bottom two rows of the map. A new city starts at size 1.
@@ -57,6 +59,8 @@ After turn 50, the game makes random draws each turn. The number of draws varies
 - **Unrest.** The city's happiness is recalculated. If unhappy citizens outnumber happy ones, the food box and shield stock are reset and the city demands the first it lacks of a Temple, Courthouse, Marketplace or Cathedral (the last only once you know Religion), and otherwise lower taxes. If the city has no Palace, its owner has more than three cities, the game looks at other cities, rating each by its surplus of happy over unhappy citizens and by how close it is. If the best rated is high enough and belongs to another civilisation, the city changes hands. Only some of the other cities are considered.
 
 ## Happiness
+
+<Plates set="citizens" />
 
 Every citizen is one of four things: happy, content, unhappy or a specialist. Specialists are taken out of the happy and unhappy pool first. The remaining citizens are content.
 

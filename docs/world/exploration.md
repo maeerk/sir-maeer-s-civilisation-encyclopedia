@@ -2,6 +2,8 @@
 
 This article covers how the map is hidden and revealed, the huts scattered over the land, the barbarians who appear on land and sea, and how global warming and pollution change the map.
 
+<Plates set="exploration" />
+
 ## The hidden map
 
 The world is 80 tiles wide and 50 tall. East and west wrap around, so the far edge of the map connects to the near edge. Rows 0 and 49 are at the top and bottom edges.

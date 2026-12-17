@@ -2,6 +2,8 @@
 
 A special resource is a bonus that sits on a square of a particular terrain. Each special replaces the square's normal output with its own. The special's terrain, movement cost and defence stay the same as the base terrain; only food, shields and trade change.
 
+<Plates set="resources" />
+
 ## Special resources table
 
 Each row gives the base terrain, the special's name, and the square's output with the special. The "Change" column shows the difference from the plain terrain.

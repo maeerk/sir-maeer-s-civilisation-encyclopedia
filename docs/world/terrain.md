@@ -2,6 +2,8 @@
 
 This article covers the twelve basic terrain types: what each produces, how far a unit moves across it, how well a defender is protected on it, and what work can change it. Special resources, which sit on top of these terrains, are covered in the [resources article](/world/resources).
 
+<Plates set="terrain" />
+
 ## Terrain types
 
 Each square of the map has one terrain type. The table gives the base output of an unimproved square with no special resource and no government effect.

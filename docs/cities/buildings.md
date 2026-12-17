@@ -4,6 +4,8 @@ This article lists every city building and every wonder. For each one it gives t
 
 ## City buildings
 
+<Plates set="buildings" />
+
 Upkeep is paid from your treasury every turn, except during Anarchy. See the notes below.
 
 | No. | Building | Shields | Upkeep | Technology needed | Effect |
@@ -50,6 +52,8 @@ Upkeep is paid from your treasury every turn, except during Anarchy. See the not
   - Spaceship parts need the Apollo Program to have been completed by anybody in the world.
 
 ## Wonders
+
+<Plates set="wonders" />
 
 A wonder can be built only once in the whole world. Its cost is shown in shields. Once a wonder is obsolete, its effect stops for everybody, though it stays in its city. A wonder becomes obsolete when any civilisation other than the barbarians learns the technology in the right-hand column. Wonders have no upkeep.
 
