@@ -1,0 +1,16 @@
+{
+  "name": "sir-maeer-civilisation-encyclopedia",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "@fontsource/alegreya": "^5.3.1",
+    "@fontsource/alegreya-sans": "^5.3.1",
+    "vitepress": "2.0.0-alpha.21",
+    "vue": "^3.5.47"
+  }
+}
