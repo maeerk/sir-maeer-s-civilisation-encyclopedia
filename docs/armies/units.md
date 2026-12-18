@@ -90,7 +90,8 @@ Build cost is shown in shields for the human player. Movement is the number of w
 A human player can delegate a Settlers unit to its home city by selecting **City Engineer** (or **Cancel Engineer**) in the **Orders** menu or by pressing `e`.
 
 - An assigned engineer evaluates legal, safe, non-destructive jobs within its home city's 21-tile workable radius (cleaning pollution, irrigating, mining, and building roads or railroads), and connects nearby friendly cities with roads (upgrading links to railroads once Railroad is discovered), while avoiding tiles already claimed by another City Engineer.
-- When no worthwhile safe work remains, the Settlers returns to its home city and waits in sentry reserve (staying automated even if nearby enemy units approach) until new work appears.
+- During wartime (or against Barbarians), if a visible enemy unit capable of attacking land comes within striking reach (accounting for movement allowance, roads, coastal warships and aircraft, while ignoring peaceful civilisations, Submarines and unarmed units), the engineer cancels active field work and either hides in the nearest reachable friendly city (sprinting along connected roads or railroads when possible) or retreats away from the attacker onto safer ground.
+- When no worthwhile safe work remains, the Settlers shelters in its home city (or another friendly city if the way home is blocked) and waits in sentry reserve — remaining automated even if nearby enemy units wake its sentry status — until safe work or the route home opens again.
 - Giving any manual order or activating the unit directly on the map or in the City Screen immediately cancels City Engineer automation and returns control to the player.
 :::
 
