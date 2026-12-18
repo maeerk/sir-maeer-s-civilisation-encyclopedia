@@ -73,14 +73,10 @@ Build cost is shown in shields for the human player. Movement is the number of w
   - Cleaning up pollution takes four turns.
 - Settlers count as a unit for unit support, so they cost shields as well as food (see Unit support).
 
-::: info Extension — City Engineer Programme
-The **City Engineer Programme** is an optional extension (`automation.city_engineer`, enabled in `B1` and disabled in `B0`).
-
-- **Manual assignment:** You choose when to delegate a Settlers unit by selecting **City Engineer** (or **Cancel Engineer**) in the **Orders** menu or by pressing `e`.
-- **Work area:** An assigned engineer operates strictly within its home city's 21-tile workable radius. It evaluates legal, safe, non-destructive jobs—cleaning pollution, irrigating, mining, and building roads or railroads—and avoids targeting a tile already claimed by another City Engineer.
-- **Home reserve & wake-up:** When no worthwhile work remains in the city's area, the Settlers returns to its home city and enters a sentry reserve so it does not ask for orders each turn. It wakes automatically at the start of a turn if new work appears.
-- **Player override:** Giving any manual order to an assigned City Engineer immediately cancels automation and returns full control to the player.
-:::
+- **City Engineer:** A human player can delegate a Settlers unit to its home city by selecting **City Engineer** (or **Cancel Engineer**) in the **Orders** menu or by pressing `e`.
+  - An assigned engineer operates strictly within its home city's 21-tile workable radius, evaluating legal, safe, non-destructive jobs (cleaning pollution, irrigating, mining, and building roads or railroads) and avoiding tiles already claimed by another City Engineer.
+  - When no worthwhile work remains in the city's area, the Settlers returns to its home city and waits in sentry reserve until new work appears.
+  - Giving any manual order immediately cancels City Engineer automation and returns control to the player.
 
 ## Diplomat
 
