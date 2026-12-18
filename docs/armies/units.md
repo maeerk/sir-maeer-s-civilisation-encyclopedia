@@ -89,9 +89,9 @@ Build cost is shown in shields for the human player. Movement is the number of w
 ::: info Extension
 A human player can delegate a Settlers unit to its home city by selecting **City Engineer** (or **Cancel Engineer**) in the **Orders** menu or by pressing `e`.
 
-- An assigned engineer operates strictly within its home city's 21-tile workable radius, evaluating legal, safe, non-destructive jobs (cleaning pollution, irrigating, mining, and building roads or railroads) and avoiding tiles already claimed by another City Engineer.
-- When no worthwhile work remains in the city's area, the Settlers returns to its home city and waits in sentry reserve until new work appears.
-- Giving any manual order immediately cancels City Engineer automation and returns control to the player.
+- An assigned engineer evaluates legal, safe, non-destructive jobs within its home city's 21-tile workable radius (cleaning pollution, irrigating, mining, and building roads or railroads), and connects nearby friendly cities with roads (upgrading links to railroads once Railroad is discovered), while avoiding tiles already claimed by another City Engineer.
+- When no worthwhile safe work remains, the Settlers returns to its home city and waits in sentry reserve (staying automated even if nearby enemy units approach) until new work appears.
+- Giving any manual order or activating the unit directly on the map or in the City Screen immediately cancels City Engineer automation and returns control to the player.
 :::
 
 ## Diplomat
