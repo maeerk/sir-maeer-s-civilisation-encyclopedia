@@ -33,5 +33,11 @@ export const sections = [
       { text: 'Diplomacy', link: '/civilisation/diplomacy', about: 'Treaties, demands and war' },
       { text: 'Winning', link: '/civilisation/winning', about: 'The ways a game can end' }
     ]
+  },
+  {
+    text: 'Extensions',
+    items: [
+      { text: 'All extensions', link: '/extensions', about: 'Index of features added beyond the original game' }
+    ]
   }
 ]

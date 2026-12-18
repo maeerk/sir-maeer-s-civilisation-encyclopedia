@@ -74,6 +74,18 @@ Nuclear units also need Nuclear Fission as well as Rocketry, and the Manhattan P
 - You can sell any building for gold equal to its shield cost.
 - A city may sell only one building per turn.
 
+::: info Extension — Wealth and Research
+A human city can choose **Wealth** (once Currency is known) or **Research** (once Writing is known) instead of building a unit or improvement.
+
+- Net shield output (after Factory, Manufacturing Plant, Power Plant and Hoover Dam bonuses) is converted 1:1 into treasury gold (**Wealth**) or research (**Research**), bypassing trade corruption and tax/science/luxury multipliers.
+- Stored shields already in the production box are preserved for the city's next build, and rush-buying or Caravan wonder help are disabled while a process is active.
+- Civil disorder suppresses conversion, and Anarchy zeroes output while still forfeiting shield storage.
+:::
+
+::: info Extension — Production Overflow
+When a city completes a unit, building or wonder, any shields produced beyond its cost carry over into the city's next build instead of being lost.
+:::
+
 ### Computer-controlled cities
 
 - Computer cities can buy shields from their treasury at 2 gold per shield, in amounts that depend on the situation: for example when the city is building a unit for a priority area, or when the civilisation is rich.

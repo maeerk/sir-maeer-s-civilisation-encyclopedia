@@ -136,3 +136,9 @@ Government types are covered in another article. The effects below concern a cit
 - **Anarchy** pays no building upkeep and no tax.
 - **Anarchy and Despotism** take one off any worked tile yield above 2 (food, shield or trade), unless the city is celebrating.
 - **Republic and Democracy** give one extra trade on each worked tile that already produces trade. A celebrating city gets this bonus from Monarchy upwards.
+
+::: info Extension — City Borders
+The 21-tile workable radius around each city is drawn on the main map in that civilisation's colour. When a Settlers unit is active, a dashed 21-tile preview shows the area a new city would claim at its current square.
+
+- This display can be toggled on or off from **City Borders** in the **Game → Options** menu.
+:::
