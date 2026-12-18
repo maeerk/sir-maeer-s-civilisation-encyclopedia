@@ -73,10 +73,13 @@ Build cost is shown in shields for the human player. Movement is the number of w
   - Cleaning up pollution takes four turns.
 - Settlers count as a unit for unit support, so they cost shields as well as food (see Unit support).
 
-- **City Engineer:** A human player can delegate a Settlers unit to its home city by selecting **City Engineer** (or **Cancel Engineer**) in the **Orders** menu or by pressing `e`.
-  - An assigned engineer operates strictly within its home city's 21-tile workable radius, evaluating legal, safe, non-destructive jobs (cleaning pollution, irrigating, mining, and building roads or railroads) and avoiding tiles already claimed by another City Engineer.
-  - When no worthwhile work remains in the city's area, the Settlers returns to its home city and waits in sentry reserve until new work appears.
-  - Giving any manual order immediately cancels City Engineer automation and returns control to the player.
+::: info Extension — City Engineer
+A human player can delegate a Settlers unit to its home city by selecting **City Engineer** (or **Cancel Engineer**) in the **Orders** menu or by pressing `e`.
+
+- An assigned engineer operates strictly within its home city's 21-tile workable radius, evaluating legal, safe, non-destructive jobs (cleaning pollution, irrigating, mining, and building roads or railroads) and avoiding tiles already claimed by another City Engineer.
+- When no worthwhile work remains in the city's area, the Settlers returns to its home city and waits in sentry reserve until new work appears.
+- Giving any manual order immediately cancels City Engineer automation and returns control to the player.
+:::
 
 ## Diplomat
 
