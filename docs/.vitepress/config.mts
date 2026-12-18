@@ -1,8 +1,8 @@
 import { defineConfig } from 'vitepress'
 import { sections } from './sections.ts'
 
-// GitHub Pages serves this repository at maeerk.github.io/sir-maeer-s-civilisation/
-const base = '/sir-maeer-s-civilisation/'
+// GitHub Pages serves this repository at maeerk.github.io/sir-maeer-s-civilisation-encyclopedia/
+const base = '/sir-maeer-s-civilisation-encyclopedia/'
 
 export default defineConfig({
   base,
