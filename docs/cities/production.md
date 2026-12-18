@@ -2,6 +2,12 @@
 
 This article covers how a city turns its worked squares into shields, what it can build, how you buy and change production, how trade is split into tax, luxury and science, how corruption works, how caravans set up trade routes, and how cities pollute. Building costs and effects are in the [buildings article](/cities/buildings). Terrain yields are covered in the [terrain article](/world/terrain).
 
+## On this page
+
+- [Shields](#shields) &middot; [Building things](#building-things)
+- **Extensions:** [Extension: Wealth and Research](#extension-wealth-and-research) &middot; [Extension: Production Overflow](#extension-production-overflow)
+- [Trade and its split](#trade-and-its-split) &middot; [Pollution](#pollution)
+
 ## Shields
 
 Each turn a city's shield output is:
@@ -74,7 +80,9 @@ Nuclear units also need Nuclear Fission as well as Rocketry, and the Manhattan P
 - You can sell any building for gold equal to its shield cost.
 - A city may sell only one building per turn.
 
-::: info Extension — Wealth and Research
+### Extension: Wealth and Research
+
+::: info Extension
 A human city can choose **Wealth** (once Currency is known) or **Research** (once Writing is known) instead of building a unit or improvement.
 
 - Net shield output (after Factory, Manufacturing Plant, Power Plant and Hoover Dam bonuses) is converted 1:1 into treasury gold (**Wealth**) or research (**Research**), bypassing trade corruption and tax/science/luxury multipliers.
@@ -82,7 +90,9 @@ A human city can choose **Wealth** (once Currency is known) or **Research** (onc
 - Civil disorder suppresses conversion, and Anarchy zeroes output while still forfeiting shield storage.
 :::
 
-::: info Extension — Production Overflow
+### Extension: Production Overflow
+
+::: info Extension
 When a city completes a unit, building or wonder, any shields produced beyond its cost carry over into the city's next build instead of being lost.
 :::
 

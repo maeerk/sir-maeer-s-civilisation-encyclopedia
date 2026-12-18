@@ -4,13 +4,24 @@ Civilization has 28 unit types. Each has a home domain (land, air or sea), an at
 
 <Plates set="units" />
 
+## On this page
+
+- [The unit table](#the-unit-table)
+- [Building units](#building-units) &middot; [How units move and fight in general](#how-units-move-and-fight-in-general)
+- **Units with special rules:**
+  - [Settlers](#settlers) ([Extension: City Engineer](#extension-city-engineer))
+  - [Diplomat](#diplomat) &middot; [Caravan](#caravan)
+  - [Transports and the Carrier](#transports-and-the-carrier) &middot; [Submarine](#submarine) &middot; [Trireme](#trireme) &middot; [Warships and land](#warships-and-land)
+  - [Air units: Fighter, Bomber and Nuclear](#air-units-fighter-bomber-and-nuclear) &middot; [Bomber](#bomber) &middot; [Nuclear](#nuclear)
+- [Vision](#vision) &middot; [Obsolescence and disbanding](#obsolescence-and-disbanding) &middot; [Unit support](#unit-support) &middot; [Computer civilisations and the difficulty level](#computer-civilisations-and-the-difficulty-level)
+
 ## The unit table
 
 Build cost is shown in shields for the human player. Movement is the number of whole moves a unit gets each turn. "Obsolete with" is the advance which stops a unit being built once you know it; see the section on obsolescence for what happens to units already in play.
 
 | Unit | Domain | Attack | Defence | Movement | Build cost (shields) | Technology required | Obsolete with |
 |---|---|---|---|---|---|---|---|
-| Settlers | Land | 0 | 1 | 1 | 40 | None | None |
+| [Settlers](#settlers) | Land | 0 | 1 | 1 | 40 | None | None |
 | Militia | Land | 1 | 1 | 1 | 10 | None | Gunpowder |
 | Phalanx | Land | 1 | 2 | 1 | 20 | Bronze Working | Gunpowder |
 | Legion | Land | 3 | 1 | 1 | 20 | Iron Working | Conscription |
@@ -24,20 +35,20 @@ Build cost is shown in shields for the human player. Movement is the number of w
 | Armor | Land | 10 | 5 | 3 | 80 | Automobile | None |
 | Mech. Inf. | Land | 6 | 6 | 3 | 50 | Labor Union | None |
 | Artillery | Land | 12 | 2 | 2 | 60 | Robotics | None |
-| Fighter | Air | 4 | 2 | 10 | 60 | Flight | None |
-| Bomber | Air | 12 | 1 | 8 | 120 | Advanced Flight | None |
-| Trireme | Sea | 1 | 0 | 3 | 40 | Map Making | Navigation |
-| Sail | Sea | 1 | 1 | 3 | 40 | Navigation | Magnetism |
-| Frigate | Sea | 2 | 2 | 3 | 40 | Magnetism | Industrialization |
+| [Fighter](#air-units-fighter-bomber-and-nuclear) | Air | 4 | 2 | 10 | 60 | Flight | None |
+| [Bomber](#bomber) | Air | 12 | 1 | 8 | 120 | Advanced Flight | None |
+| [Trireme](#trireme) | Sea | 1 | 0 | 3 | 40 | Map Making | Navigation |
+| [Sail](#transports-and-the-carrier) | Sea | 1 | 1 | 3 | 40 | Navigation | Magnetism |
+| [Frigate](#transports-and-the-carrier) | Sea | 2 | 2 | 3 | 40 | Magnetism | Industrialization |
 | Ironclad | Sea | 4 | 4 | 4 | 60 | Steam Engine | Combustion |
 | Cruiser | Sea | 6 | 6 | 6 | 80 | Combustion | None |
 | Battleship | Sea | 18 | 12 | 4 | 160 | Steel | None |
-| Submarine | Sea | 8 | 2 | 3 | 50 | Mass Production | None |
-| Carrier | Sea | 1 | 12 | 5 | 160 | Advanced Flight | None |
-| Transport | Sea | 0 | 3 | 4 | 50 | Industrialization | None |
-| Nuclear | Air | 99 | 0 | 16 | 160 | Rocketry | None |
-| Diplomat | Land | 0 | 0 | 2 | 30 | Writing | None |
-| Caravan | Land | 0 | 1 | 1 | 50 | Trade | None |
+| [Submarine](#submarine) | Sea | 8 | 2 | 3 | 50 | Mass Production | None |
+| [Carrier](#transports-and-the-carrier) | Sea | 1 | 12 | 5 | 160 | Advanced Flight | None |
+| [Transport](#transports-and-the-carrier) | Sea | 0 | 3 | 4 | 50 | Industrialization | None |
+| [Nuclear](#nuclear) | Air | 99 | 0 | 16 | 160 | Rocketry | None |
+| [Diplomat](#diplomat) | Land | 0 | 0 | 2 | 30 | Writing | None |
+| [Caravan](#caravan) | Land | 0 | 1 | 1 | 50 | Trade | None |
 
 ## Building units
 
@@ -73,7 +84,9 @@ Build cost is shown in shields for the human player. Movement is the number of w
   - Cleaning up pollution takes four turns.
 - Settlers count as a unit for unit support, so they cost shields as well as food (see Unit support).
 
-::: info Extension — City Engineer
+### Extension: City Engineer
+
+::: info Extension
 A human player can delegate a Settlers unit to its home city by selecting **City Engineer** (or **Cancel Engineer**) in the **Orders** menu or by pressing `e`.
 
 - An assigned engineer operates strictly within its home city's 21-tile workable radius, evaluating legal, safe, non-destructive jobs (cleaning pollution, irrigating, mining, and building roads or railroads) and avoiding tiles already claimed by another City Engineer.
