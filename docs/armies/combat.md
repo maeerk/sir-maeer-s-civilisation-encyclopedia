@@ -191,6 +191,18 @@ A forced capture:
 - **Palace.** If the captured city has the Palace, the victim's spaceship is lost.
 - **Destroyed civilisations.** If the victim has no cities left, it is removed from the game, and its units are removed with it. The human player's civilisation is never removed this way.
 
+### Extension: Raze City
+
+::: info Extension
+When your land forces conquer an enemy city by force and it survives the capture, you can choose either to **Occupy city** or to **Raze to the ground**.
+
+- **Any surviving city** can be razed regardless of size, including capitals and cities holding Wonders of the World.
+- Selecting **Raze to the ground** opens a confirmation prompt defaulting safely to **No, keep the city** and listing every Wonder in the city that will be permanently lost.
+- Confirming destroys the city completely — buildings, trade routes, units homed to it, and any Wonders inside it are gone for good, leaving bare ground behind (and eliminating the rival civilisation if it was their last city).
+- You still plunder gold from the victim's treasury and still choose an advance to steal, with no extra diplomatic penalty beyond normal war.
+- Only human players can raze cities, and only on military conquest; Diplomat-incited revolts and computer captures always keep a surviving city.
+:::
+
 ## Civil war
 
 When the capital of a computer civilisation falls to a forced capture, a civil war may follow. All of these must hold:
