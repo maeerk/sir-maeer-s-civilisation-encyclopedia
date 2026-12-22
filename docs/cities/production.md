@@ -5,7 +5,7 @@ This article covers how a city turns its worked squares into shields, what it ca
 ## On this page
 
 - [Shields](#shields) &middot; [Building things](#building-things)
-- **Extensions:** [Extension: Wealth and Research](#extension-wealth-and-research) &middot; [Extension: Production Overflow](#extension-production-overflow)
+- **Extensions:** [Extension: Wealth and Research](#extension-wealth-and-research) &middot; [Extension: Production Overflow](#extension-production-overflow) &middot; [Extension: City Governor](#extension-city-governor)
 - [Trade and its split](#trade-and-its-split) &middot; [Pollution](#pollution)
 
 ## Shields
@@ -87,13 +87,29 @@ A human city can choose **Wealth** (once Currency is known) or **Research** (onc
 
 - Net shield output (after Factory, Manufacturing Plant, Power Plant and Hoover Dam bonuses) is converted 1:1 into treasury gold (**Wealth**) or research (**Research**), bypassing trade corruption and tax/science/luxury multipliers.
 - Stored shields already in the production box are preserved for the city's next build, and rush-buying or Caravan wonder help are disabled while a process is active.
-- Civil disorder suppresses conversion, and Anarchy zeroes output while still forfeiting shield storage.
+- Civil disorder suppresses conversion, and Anarchy zeroes output while still forfeiting shield storage. The production menu shows `+0` for both while the city is in disorder or the nation is in Anarchy.
 :::
 
 ### Extension: Production Overflow
 
 ::: info Extension
-When a city completes a unit, building or wonder, any shields produced beyond its cost carry over into the city's next build instead of being lost.
+When a city completes a unit, building or wonder, any shields produced beyond its cost carry over into the city's next build instead of being lost. Buying an order that already holds more shields than it needs also keeps the surplus.
+:::
+
+### Extension: City Governor
+
+::: info Extension
+Press **Shift-A** in the city screen, or right-click **CHANGE** (which then reads **AUTO**), to let the governor choose production for a human city. Click it again to take over manually. The Info page of the city screen shows why the governor picked its current item.
+
+Items are reviewed every turn after the city's trade, corruption, science and mood are worked out, using that city's own figures. An item already under way is replaced **only** by an emergency (defence or unrest); stored shields move to the new item. Priorities, in order:
+
+1. **Emergency defence:** an undefended city, or one whose garrison strength (summed defence of defender-role land units, ×1.5 behind City Walls) is below the visible enemy attack strength within 4 squares, builds defenders (up to 6, scored by defence per shield; Catapults and Knights do not count as defenders) or City Walls. If a full garrison of 6 is still outmatched, it builds City Walls. Reasons show the numbers, such as `Phalanx: defence 0/4`.
+2. **Order and unrest:** if the city is in disorder, or is growing and its next citizen would tip it into disorder, it builds a cure — up to 3 armed units for martial law under governments below Republic when no building can be added, or a happiness building (Temple, Colosseum, Cathedral or Marketplace).
+3. **Wartime mobilisation:** when at war (in contact without peace), a city builds Barracks and keeps up to `1 + size ÷ 4` attackers (role-1 land units; never Militia or Phalanx; uncapped under the War policy), then moves on to growth and trade.
+4. **Growth, engineers and economy:** Aqueduct from size 9 (one before the cap of 10), Settlers for a quiet city of size 3 or more with food surplus of at least 2, land work, and no Settlers of its own (adopted by the [City Engineer](/armies/units#extension-city-engineer) at the next turn start), and economy/industrial buildings (Marketplace, Library, Courthouse, Bank, University, Factory, Mfg. Plant, Hydro Plant) only when expected output exceeds upkeep.
+5. **Fallback when nothing useful remains:** **Wealth** while the treasury is below `20 + 30 × cities` (configurable via `governor.treasury_base` and `governor.treasury_per_city`), or **Research** above it (whichever is unlocked). Both are reconsidered every turn even with shields stored. Before Wealth and Research are unlocked, idle cities build two defenders, a Temple, City Walls, upkeep-free defenders, the cheapest unclaimed Wonder that no other own city is building, and finally defenders up to 6.
+
+The governor never plans ships, aircraft, Caravans, or Diplomats. Computer-controlled cities do not use this governor.
 :::
 
 ### Computer-controlled cities

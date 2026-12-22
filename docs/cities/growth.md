@@ -7,7 +7,7 @@ This article covers how a city comes into being, how it feeds its citizens and g
 ## On this page
 
 - [Founding a city](#founding-a-city) &middot; [The squares a city works](#the-squares-a-city-works) ([Extension: City Borders](#extension-city-borders))
-- [Food](#food) &middot; [Happiness](#happiness) &middot; [Celebration](#celebration) &middot; [Specialists](#specialists) &middot; [Size changes from Settlers](#size-changes-from-settlers) &middot; [Government effects on cities](#government-effects-on-cities)
+- [Food](#food) &middot; [Happiness](#happiness) ([Extension: Civil Disorder Doctor](#extension-civil-disorder-doctor)) &middot; [Celebration](#celebration) &middot; [Specialists](#specialists) &middot; [Size changes from Settlers](#size-changes-from-settlers) &middot; [Government effects on cities](#government-effects-on-cities)
 
 ## Founding a city
 
@@ -108,6 +108,12 @@ Every citizen is one of four things: happy, content, unhappy or a specialist. Sp
 - Disorder ends as soon as happy citizens are equal to or greater than unhappy ones.
 - Under **Democracy**, a city that is still in disorder on the turn after it fell into disorder causes the government to collapse into Anarchy.
 - The city's citizens are only counted as happy, content or unhappy when the game option that enables happiness is on, which is the default. If it is off, cities never enter disorder.
+
+### Extension: Civil Disorder Doctor
+
+::: info Extension
+When a human city enters civil disorder, the alert replaces the generic riot notice with a breakdown of the cause (unhappy versus happy citizens, including units abroad under Republic and Democracy) and ranked cures: assigning an Entertainer (marked safe or with a starvation-risk warning), raising the luxury rate, building a happiness improvement, or garrisoning martial-law units where the government allows them.
+:::
 
 ## Celebration
 

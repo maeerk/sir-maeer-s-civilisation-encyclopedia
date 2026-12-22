@@ -106,6 +106,15 @@ A spaceship is lost when its owner's capital is captured. A spaceship is also lo
 
 The computer launches its ship as soon as it cannot fit the next part it builds, whatever the chance of success. It also launches once the chance is at least 40 percent, you know Space Flight, and one of several tests holds: its chance is above 75 percent, you rank above it, or your own spaceship puts it under pressure.
 
+### Extension: Enemy Spaceships
+
+::: info Extension
+Reports and automatic pictures of the spaceships that other nations build and launch can be turned off via **Enemy Spaceships** in the **Game → Options** menu (enabled by default).
+
+- Enemy ships are still built, launched, and can still win the game; only the unsolicited prompts and screens are hidden.
+- You can inspect all spaceships at any time via **Spaceships** in the **World** menu.
+:::
+
 ## The score
 
 The score is worked out from the following terms. The total is never below zero.
